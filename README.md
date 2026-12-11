@@ -79,9 +79,21 @@ Este espacio en GitHub funciona como mi portafolio técnico público: aquí docu
 ## Estadísticas y Actividad en GitHub
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=miguelproxx24&show_icons=true&bg_color=0D1117&title_color=00E5FF&icon_color=0EA5E9&text_color=E2E8F0&border_color=1E3A5F&locale=es" alt="Estadísticas de GitHub de Miguel Romero" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=miguelproxx24&layout=compact&bg_color=0D1117&title_color=00E5FF&text_color=E2E8F0&border_color=1E3A5F&locale=es" alt="Lenguajes más utilizados" />
+  <a href="https://github.com/miguelproxx24?tab=followers">
+    <img src="https://img.shields.io/github/followers/miguelproxx24?label=Seguidores&style=for-the-badge&color=00E5FF&labelColor=0D1117&logo=github" alt="Seguidores en GitHub" />
+  </a>
+  <a href="https://github.com/miguelproxx24?tab=stars">
+    <img src="https://img.shields.io/github/stars/miguelproxx24?affiliations=OWNER&label=Estrellas&style=for-the-badge&color=0EA5E9&labelColor=0D1117&logo=github" alt="Estrellas en repositorios" />
+  </a>
+  <a href="https://github.com/miguelproxx24/vlsm-networking-tools">
+    <img src="https://img.shields.io/github/last-commit/miguelproxx24/vlsm-networking-tools?label=%C3%9Altimo_Commit_VLSM_Tools&style=for-the-badge&color=2563EB&labelColor=0D1117&logo=git" alt="Último commit en vlsm-networking-tools" />
+  </a>
+  <a href="https://github.com/miguelproxx24/vlsm-networking-tools">
+    <img src="https://img.shields.io/github/languages/top/miguelproxx24/vlsm-networking-tools?style=for-the-badge&color=06B6D4&labelColor=0D1117" alt="Lenguaje principal" />
+  </a>
 </div>
+
+> El historial detallado de commits y contribuciones está disponible directamente en el gráfico de actividad nativo de GitHub al pie de este perfil.
 
 ---
 
