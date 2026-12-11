@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="55%" stop-color="#0B1324"/>
+      <stop offset="100%" stop-color="#091A32"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00E5FF"/>
+      <stop offset="50%" stop-color="#0EA5E9"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+    <linearGradient id="waveGrad" x1="650" y1="150" x2="1180" y2="150" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.15"/>
+      <stop offset="50%" stop-color="#00E5FF" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0.4"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="300" rx="14" fill="url(#bg)"/>
+  <rect x="1" y="1" width="1198" height="298" rx="13" stroke="#1E3A5F" stroke-width="1.5"/>
+
+  <!-- Subtle tech grid -->
+  <g stroke="#0EA5E9" stroke-opacity="0.07" stroke-width="1">
+    <line x1="0" y1="60" x2="1200" y2="60"/>
+    <line x1="0" y1="120" x2="1200" y2="120"/>
+    <line x1="0" y1="180" x2="1200" y2="180"/>
+    <line x1="0" y1="240" x2="1200" y2="240"/>
+    <line x1="200" y1="0" x2="200" y2="300"/>
+    <line x1="400" y1="0" x2="400" y2="300"/>
+    <line x1="600" y1="0" x2="600" y2="300"/>
+    <line x1="800" y1="0" x2="800" y2="300"/>
+    <line x1="1000" y1="0" x2="1000" y2="300"/>
+  </g>
+
+  <!-- Modulated RF / Signal Waveform Decoration -->
+  <path d="M670 150 Q700 85 730 150 T790 150 T840 150 T875 150 T900 150 T925 150 T960 150 T1010 150 T1070 150 T1130 150" stroke="url(#waveGrad)" stroke-width="2.5" fill="none"/>
+  <path d="M690 150 Q735 110 780 150 T870 150 T960 150 T1050 150 T1140 150" stroke="#38BDF8" stroke-opacity="0.3" stroke-width="1.5" stroke-dasharray="4 4" fill="none"/>
+
+  <!-- Network Nodes -->
+  <g stroke="#0EA5E9" stroke-opacity="0.45" stroke-width="1.2">
+    <line x1="940" y1="65" x2="1040" y2="95"/>
+    <line x1="1040" y1="95" x2="1115" y2="60"/>
+    <line x1="1040" y1="95" x2="1085" y2="215"/>
+    <line x1="940" y1="225" x2="1085" y2="215"/>
+  </g>
+  <g>
+    <circle cx="940" cy="65" r="4.5" fill="#00E5FF"/>
+    <circle cx="1040" cy="95" r="5.5" fill="#0EA5E9"/>
+    <circle cx="1115" cy="60" r="4" fill="#FFFFFF"/>
+    <circle cx="940" cy="225" r="4" fill="#38BDF8"/>
+    <circle cx="1085" cy="215" r="5" fill="#00E5FF"/>
+  </g>
+
+  <!-- Left Accent Bar -->
+  <rect x="52" y="68" width="5" height="164" rx="2.5" fill="url(#accent)"/>
+
+  <!-- Typography -->
+  <text x="78" y="92" fill="#00E5FF" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="2.5">PORTAFOLIO DE INGENIERÍA &amp; TECNOLOGÍA</text>
+  <text x="78" y="152" fill="#FFFFFF" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="48" font-weight="800">Miguel Romero</text>
+  <text x="78" y="192" fill="#CBD5E1" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="500">Telecomunicaciones (ESPE) · Redes · Procesamiento de Señales · SDR · IA Local</text>
+
+  <!-- Tag pills -->
+  <rect x="78" y="214" width="118" height="28" rx="6" fill="#0F172A" stroke="#00E5FF" stroke-width="1"/>
+  <text x="137" y="233" text-anchor="middle" fill="#E0F2FE" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600">VLSM / VLAN</text>
+
+  <rect x="208" y="214" width="136" height="28" rx="6" fill="#0F172A" stroke="#0EA5E9" stroke-width="1"/>
+  <text x="276" y="233" text-anchor="middle" fill="#E0F2FE" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600">AM · FM · PM</text>
+
+  <rect x="356" y="214" width="152" height="28" rx="6" fill="#0F172A" stroke="#0EA5E9" stroke-width="1"/>
+  <text x="432" y="233" text-anchor="middle" fill="#E0F2FE" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600">MATLAB &amp; GNU Radio</text>
+
+  <rect x="520" y="214" width="116" height="28" rx="6" fill="#0F172A" stroke="#2563EB" stroke-width="1"/>
+  <text x="578" y="233" text-anchor="middle" fill="#E0F2FE" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600">RTL-SDR / IA</text>
+</svg>
